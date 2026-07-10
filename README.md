@@ -1,6 +1,5 @@
 # Student-Grade-Calculator-Java
 A Java mini project to calculate student grades based on marks.
-# Student Grade Calculator (Java)
 
 ## Overview
 The Student Grade Calculator is a simple Java console application that calculates the total marks, percentage, and final grade based on the marks entered for multiple subjects.
